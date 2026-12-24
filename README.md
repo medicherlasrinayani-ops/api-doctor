@@ -13,8 +13,10 @@ A cloud-hosted API monitoring and live diagnostic tool built with **Python, Flas
 - Database & Automation: SQLite, Linux `cron`, Git/GitHub
 
 📸 Live Deployment Screenshots
-![Azure VM Running](azure-vm.png)
-![API Doctor Live Dashboard](live-dashboard.png)
-![Degraded API 50/100](Live dashboard 1.png)
+![Azure VM Running](azure-vm.png.png)
+![Healthy API 100/100](live-dashboard.png.png)
+![Degraded API 50/100](Live%20dashboard%201.png)
+![Failed API 0/100](Live%20dashboard%202.png)
+
 
 
