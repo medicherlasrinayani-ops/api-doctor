@@ -16,5 +16,5 @@ A cloud-hosted API monitoring and live diagnostic tool built with **Python, Flas
 ![Azure VM Running](azure-vm.png)
 ![API Doctor Live Dashboard](live-dashboard.png)
 ![Degraded API 50/100](Live dashboard 1.png)
-![Failed API 0/100](Live dashboard 2.png)
+
 
