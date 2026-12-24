@@ -1,0 +1,7 @@
+apis:
+  - name: "GitHub API"
+    url: "https://github.com"
+  - name: "Google Search"
+    url: "https://google.com"
+  - name: "Broken Test API"
+    url: "https://httpstat.us"
